@@ -1,4 +1,4 @@
 [submodule "Memtly.Core"]
 	path = Memtly.Core
-	url = ../memtly.core.git
+	url = https://github.com/DigitalMotionTech/Memtly.Core.git
 	branch = master
